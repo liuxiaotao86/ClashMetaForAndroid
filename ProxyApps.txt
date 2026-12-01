@@ -4,6 +4,7 @@ cn.gavinliu.snapmod
 cn.wps.moffice_eng
 com.Bureau81.OPERATOR
 com.HoYoverse.Nap
+com.HoYoverse.Planet
 com.Yostar.AzurpromiliaJP
 com.abjlvcha.main
 com.abs.cpu_z_advance
@@ -13,6 +14,7 @@ com.authy.authy
 com.bstar.intl
 com.cainiao.cnintl4android
 com.chartcross.gpstest
+com.cmi.jego.global
 com.deepseek.chat
 com.didiglobal.passenger
 com.digibites.accubattery
@@ -46,9 +48,12 @@ com.instagram.android
 com.instagram.barcelona
 com.iqiyi.i18n
 com.jkydt.app
+com.kakao.talk
 com.larus.wolf
+com.mapway.beijingmetro
 com.mi.android.globalFileexplorer
 com.miHoYo.GenshinImpact
+com.miHoYo.Planet
 com.mihoyo.hoyolab
 com.moonshot.kimichat
 com.navercorp.game.android.community
@@ -69,9 +74,11 @@ com.tencent.voov
 com.tencent.wxpai
 com.tgc.sky.android
 com.twitter.android
+com.valvesoftware.android.steam.community
 com.whatsapp
 com.wrongchao.v2vpn
 com.x.aniimos
+com.xinlukou.metroman
 com.youku.international.phone
 eu.darken.sdmse
 flar2.devcheck
