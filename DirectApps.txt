@@ -1,3 +1,9 @@
+
+com.baidu.input
+com.xinlukou.metroman
+com.mapway.beijingmetro
+com.miHoYo.Planet
+
 app.alextran.immich
 bin.mt.plus
 bin.mt.termex
