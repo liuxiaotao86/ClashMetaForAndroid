@@ -1,9 +1,3 @@
-
-com.baidu.input
-com.xinlukou.metroman
-com.mapway.beijingmetro
-com.miHoYo.Planet
-
 app.alextran.immich
 bin.mt.plus
 bin.mt.termex
@@ -58,8 +52,10 @@ com.lockscreen.round
 com.luna.music
 com.manjuu.promilia
 com.manjuu.promilia.cloud
+com.mapway.beijingmetro
 com.mi.globalbrowser
 com.miHoYo.Nap
+com.miHoYo.Planet
 com.miHoYo.Yuanshen
 com.miHoYo.cloudgames.Nap
 com.miHoYo.cloudgames.ys
@@ -117,6 +113,7 @@ com.xbrowser.play
 com.xiaomi.router
 com.xiaomi.shop
 com.xingin.xhs
+com.xinlukou.metroman
 com.xunmeng.pinduoduo
 com.yitong.mbank.psbc
 com.ym.xysz.mhxh

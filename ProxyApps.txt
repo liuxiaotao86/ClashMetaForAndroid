@@ -50,10 +50,8 @@ com.iqiyi.i18n
 com.jkydt.app
 com.kakao.talk
 com.larus.wolf
-com.mapway.beijingmetro
 com.mi.android.globalFileexplorer
 com.miHoYo.GenshinImpact
-com.miHoYo.Planet
 com.mihoyo.hoyolab
 com.moonshot.kimichat
 com.navercorp.game.android.community
@@ -78,7 +76,6 @@ com.valvesoftware.android.steam.community
 com.whatsapp
 com.wrongchao.v2vpn
 com.x.aniimos
-com.xinlukou.metroman
 com.youku.international.phone
 eu.darken.sdmse
 flar2.devcheck

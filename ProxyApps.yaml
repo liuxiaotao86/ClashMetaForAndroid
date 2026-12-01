@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-12-01 21:32:58
+payload: # CreatedTime：2026-12-01 21:35:43
   - PROCESS-NAME,ai.x.grok.bot	 #Grok Bot
   - PROCESS-NAME,chat.hifun.android	 #HiFun嗨翻
   - PROCESS-NAME,cn.gavinliu.snapmod	 #Snapmod
@@ -51,10 +51,8 @@ payload: # CreatedTime：2026-12-01 21:32:58
   - PROCESS-NAME,com.jkydt.app	 #驾考一点通
   - PROCESS-NAME,com.kakao.talk	 #KakaoTalk
   - PROCESS-NAME,com.larus.wolf	 #Dola
-  - PROCESS-NAME,com.mapway.beijingmetro	 #北京地铁
   - PROCESS-NAME,com.mi.android.globalFileexplorer	 #文件管理
   - PROCESS-NAME,com.miHoYo.GenshinImpact	 #原神
-  - PROCESS-NAME,com.miHoYo.Planet	 #星布谷地
   - PROCESS-NAME,com.mihoyo.hoyolab	 #HoYoLAB
   - PROCESS-NAME,com.moonshot.kimichat	 #Kimi
   - PROCESS-NAME,com.navercorp.game.android.community	 #치지직
@@ -79,7 +77,6 @@ payload: # CreatedTime：2026-12-01 21:32:58
   - PROCESS-NAME,com.whatsapp	 #WhatsApp
   - PROCESS-NAME,com.wrongchao.v2vpn	 #V2VPN
   - PROCESS-NAME,com.x.aniimos	 #Aniimo
-  - PROCESS-NAME,com.xinlukou.metroman	 #地铁通
   - PROCESS-NAME,com.youku.international.phone	 #YOUKU
   - PROCESS-NAME,eu.darken.sdmse	 #SD Maid SE
   - PROCESS-NAME,flar2.devcheck	 #DevCheck
