@@ -79,8 +79,6 @@ com.whatsapp
 com.wrongchao.v2vpn
 com.x.aniimos
 com.youku.international.phone
-com.zte.smarthome
-com.zte.smarthome.abroad
 eu.darken.sdmse
 flar2.devcheck
 gr.nikolasspyr.integritycheck

@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-12-12 02:35:53
+payload: # CreatedTime：2026-12-12 02:37:37
   - PROCESS-NAME,ai.x.grok	 #Grok
   - PROCESS-NAME,ai.x.grok.bot	 #Grok Bot
   - PROCESS-NAME,chat.hifun.android	 #HiFun嗨翻
@@ -80,8 +80,6 @@ payload: # CreatedTime：2026-12-12 02:35:53
   - PROCESS-NAME,com.wrongchao.v2vpn	 #V2VPN
   - PROCESS-NAME,com.x.aniimos	 #Aniimo
   - PROCESS-NAME,com.youku.international.phone	 #YOUKU
-  - PROCESS-NAME,com.zte.smarthome	 #中兴智慧生活
-  - PROCESS-NAME,com.zte.smarthome.abroad	 #中兴智慧生活
   - PROCESS-NAME,eu.darken.sdmse	 #SD Maid SE
   - PROCESS-NAME,flar2.devcheck	 #DevCheck
   - PROCESS-NAME,gr.nikolasspyr.integritycheck	 #Play Integrity API Checker
