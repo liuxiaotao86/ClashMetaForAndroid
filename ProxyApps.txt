@@ -1,3 +1,4 @@
+ai.x.grok
 ai.x.grok.bot
 chat.hifun.android
 cn.gavinliu.snapmod
@@ -11,6 +12,7 @@ com.abs.cpu_z_advance
 com.absinthe.libchecker
 com.anthropic.claude
 com.authy.authy
+com.block.juggle
 com.bstar.intl
 com.cainiao.cnintl4android
 com.chartcross.gpstest
@@ -77,6 +79,8 @@ com.whatsapp
 com.wrongchao.v2vpn
 com.x.aniimos
 com.youku.international.phone
+com.zte.smarthome
+com.zte.smarthome.abroad
 eu.darken.sdmse
 flar2.devcheck
 gr.nikolasspyr.integritycheck
