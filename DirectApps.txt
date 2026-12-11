@@ -1,3 +1,5 @@
+com.zte.smarthome
+com.zte.smarthome.abroad
 app.alextran.immich
 bin.mt.plus
 bin.mt.termex
