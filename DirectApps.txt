@@ -1,3 +1,5 @@
+com.tencent.tmgp.dfm
+com.tencent.jkchess
 app.alextran.immich
 bin.mt.plus
 bin.mt.termex
