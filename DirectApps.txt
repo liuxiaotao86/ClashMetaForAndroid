@@ -1,9 +1,3 @@
-com.tencent.voov
-com.spotify.music
-com.ss.android.lark
-
-com.larksuite.suite
-
 app.alextran.immich
 bin.mt.plus
 bin.mt.termex
@@ -87,6 +81,7 @@ com.sdu.didi.psnger
 com.simpleweather.app
 com.sina.weibo
 com.sinovatech.unicom.ui
+com.spotify.music
 com.ss.android.article.video.phone
 com.ss.android.lark
 com.ss.android.ugc.aweme
@@ -106,6 +101,7 @@ com.tencent.tmgp.codev
 com.tencent.tmgp.pubgmhd
 com.tencent.tmgp.sgame
 com.tencent.tmgp.speedmobile
+com.tencent.voov
 com.tencent.weread
 com.termux
 com.tocoding.neutral
