@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-12-19 08:41:20
+payload: # CreatedTime：2026-12-19 08:49:25
   - PROCESS-NAME,app.alextran.immich	 #Immich
   - PROCESS-NAME,bin.mt.plus	 #MT管理器
   - PROCESS-NAME,bin.mt.termex	 #MT终端扩展包
@@ -94,11 +94,13 @@ payload: # CreatedTime：2026-12-19 08:41:20
   - PROCESS-NAME,com.tencent.gamematrix.pubgmhd	 #和平精英云游戏
   - PROCESS-NAME,com.tencent.gamematrix.speedmobile	 #云·QQ飞车
   - PROCESS-NAME,com.tencent.gamematrix.tmgp.sgame	 #云·王者荣耀
+  - PROCESS-NAME,com.tencent.jkchess	 #金铲铲之战
   - PROCESS-NAME,com.tencent.mm	 #微信
   - PROCESS-NAME,com.tencent.mobileqq	 #QQ
   - PROCESS-NAME,com.tencent.start	 #腾讯START云游戏
   - PROCESS-NAME,com.tencent.tim	 #TIM
   - PROCESS-NAME,com.tencent.tmgp.codev	 #无畏契约：源能行动
+  - PROCESS-NAME,com.tencent.tmgp.dfm	 #三角洲行动
   - PROCESS-NAME,com.tencent.tmgp.pubgmhd	 #和平精英
   - PROCESS-NAME,com.tencent.tmgp.sgame	 #王者荣耀
   - PROCESS-NAME,com.tencent.tmgp.speedmobile	 #QQ飞车

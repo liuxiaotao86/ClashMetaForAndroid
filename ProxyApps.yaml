@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-12-19 08:42:32
+payload: # CreatedTime：2026-12-19 08:49:25
   - PROCESS-NAME,ai.x.grok	 #Grok
   - PROCESS-NAME,ai.x.grok.bot	 #Grok Bot
   - PROCESS-NAME,chat.hifun.android	 #HiFun嗨翻
@@ -75,9 +75,7 @@ payload: # CreatedTime：2026-12-19 08:42:32
   - PROCESS-NAME,com.starbucks.cn	 #星巴克
   - PROCESS-NAME,com.stardesk	 #StarDesk
   - PROCESS-NAME,com.surfshark.vpnclient.android	 #Surfshark
-  - PROCESS-NAME,com.tencent.jkchess	 #金铲铲之战
   - PROCESS-NAME,com.tencent.qqlivei18n.us	 #Tencent Video
-  - PROCESS-NAME,com.tencent.tmgp.dfm	 #三角洲行动
   - PROCESS-NAME,com.tencent.wxpai	 #TenPayGo
   - PROCESS-NAME,com.tgc.sky.android	 #Sky
   - PROCESS-NAME,com.twitter.android	 #X

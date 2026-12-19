@@ -1,5 +1,3 @@
-com.tencent.tmgp.dfm
-com.tencent.jkchess
 app.alextran.immich
 bin.mt.plus
 bin.mt.termex
@@ -95,11 +93,13 @@ com.tencent.androidqqmail
 com.tencent.gamematrix.pubgmhd
 com.tencent.gamematrix.speedmobile
 com.tencent.gamematrix.tmgp.sgame
+com.tencent.jkchess
 com.tencent.mm
 com.tencent.mobileqq
 com.tencent.start
 com.tencent.tim
 com.tencent.tmgp.codev
+com.tencent.tmgp.dfm
 com.tencent.tmgp.pubgmhd
 com.tencent.tmgp.sgame
 com.tencent.tmgp.speedmobile

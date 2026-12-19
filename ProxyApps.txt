@@ -74,9 +74,7 @@ com.ss.android.ugc.trill
 com.starbucks.cn
 com.stardesk
 com.surfshark.vpnclient.android
-com.tencent.jkchess
 com.tencent.qqlivei18n.us
-com.tencent.tmgp.dfm
 com.tencent.wxpai
 com.tgc.sky.android
 com.twitter.android
