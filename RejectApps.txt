@@ -17,3 +17,4 @@ moe.shizuku.privileged.api
 org.fossify.message
 org.fossify.messages
 org.videolan.vlc
+com.media.music.mp3.musicplayer
