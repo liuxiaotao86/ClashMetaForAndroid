@@ -1,7 +1,8 @@
-payload: # CreatedTime：2026-12-19 08:49:25
+payload: # CreatedTime：2026-12-22 16:10:24
   - PROCESS-NAME,app.alextran.immich	 #Immich
   - PROCESS-NAME,bin.mt.plus	 #MT管理器
   - PROCESS-NAME,bin.mt.termex	 #MT终端扩展包
+  - PROCESS-NAME,btm.m.auraplayer	 #Aura Player
   - PROCESS-NAME,cmb.pb	 #招商银行
   - PROCESS-NAME,cn.com.cmbc.newmbank	 #民生银行
   - PROCESS-NAME,cn.com.shbank.mper	 #上海银行
