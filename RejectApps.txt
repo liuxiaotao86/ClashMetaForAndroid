@@ -9,6 +9,7 @@ com.google.android.apps.photosgo
 com.google.ar.lens
 com.lockscreen.round
 com.lockscreen.square
+com.media.music.mp3.musicplayer
 com.speedsoftware.explorer
 com.topjohnwu.magisk
 com.vincentlee.compass
@@ -17,4 +18,3 @@ moe.shizuku.privileged.api
 org.fossify.message
 org.fossify.messages
 org.videolan.vlc
-com.media.music.mp3.musicplayer

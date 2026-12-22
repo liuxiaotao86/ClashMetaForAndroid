@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-11-16 20:16:06
+payload: # CreatedTime：2026-12-22 16:09:03
   - PROCESS-NAME,com.ImageStitch.lxt	 #拼图
   - PROCESS-NAME,com.duokan.phone.remotecontroller	 #万能遥控
   - PROCESS-NAME,com.farmerbb.notepad	 #Notepad
@@ -10,6 +10,7 @@ payload: # CreatedTime：2026-11-16 20:16:06
   - PROCESS-NAME,com.google.ar.lens	 #智能镜头
   - PROCESS-NAME,com.lockscreen.round	 #锁屏
   - PROCESS-NAME,com.lockscreen.square	 #锁屏
+  - PROCESS-NAME,com.media.music.mp3.musicplayer
   - PROCESS-NAME,com.speedsoftware.explorer	 #Explorer
   - PROCESS-NAME,com.topjohnwu.magisk	 #Magisk面具
   - PROCESS-NAME,com.vincentlee.compass	 #指南针
