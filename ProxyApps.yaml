@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-12-19 08:49:25
+payload: # CreatedTime：2026-12-22 16:07:33
   - PROCESS-NAME,ai.x.grok	 #Grok
   - PROCESS-NAME,ai.x.grok.bot	 #Grok Bot
   - PROCESS-NAME,chat.hifun.android	 #HiFun嗨翻
@@ -11,7 +11,6 @@ payload: # CreatedTime：2026-12-19 08:49:25
   - PROCESS-NAME,com.abjlvcha.main	 #绿茶VPN
   - PROCESS-NAME,com.abs.cpu_z_advance	 #CPU X
   - PROCESS-NAME,com.absinthe.libchecker	 #LibChecker
-  - PROCESS-NAME,com.aitutor.hippo	 #豆包爱学
   - PROCESS-NAME,com.anthropic.claude	 #Claude
   - PROCESS-NAME,com.authy.authy	 #Authy
   - PROCESS-NAME,com.block.juggle	 #Block Blast!
@@ -43,8 +42,6 @@ payload: # CreatedTime：2026-12-19 08:49:25
   - PROCESS-NAME,com.google.android.safetycore	 #Android System SafetyCore
   - PROCESS-NAME,com.google.android.youtube	 #YouTube
   - PROCESS-NAME,com.google.ar.core	 #Google Play Services for AR
-  - PROCESS-NAME,com.gzhy.mnjmsjtly.vivo	 #模拟解谜世界
-  - PROCESS-NAME,com.gzss.wdfd.vivo	 #我的飞刀
   - PROCESS-NAME,com.hunantv.imgo.activity.inter	 #MangoTV
   - PROCESS-NAME,com.icalculatorapp.icalculator	 #计算器
   - PROCESS-NAME,com.ilivedata.viitor	 #ViiTor实时翻译
@@ -56,13 +53,11 @@ payload: # CreatedTime：2026-12-19 08:49:25
   - PROCESS-NAME,com.jkydt.app	 #驾考一点通
   - PROCESS-NAME,com.kakao.talk	 #KakaoTalk
   - PROCESS-NAME,com.larus.wolf	 #Dola
-  - PROCESS-NAME,com.ly.xssjbljq.vivo	 #像素世界：部落崛起
   - PROCESS-NAME,com.mi.android.globalFileexplorer	 #文件管理
   - PROCESS-NAME,com.miHoYo.GenshinImpact	 #原神
   - PROCESS-NAME,com.mihoyo.hoyolab	 #HoYoLAB
   - PROCESS-NAME,com.moonshot.kimichat	 #Kimi
   - PROCESS-NAME,com.navercorp.game.android.community	 #치지직
-  - PROCESS-NAME,com.nebula.karing	 #Karing
   - PROCESS-NAME,com.netease.ko	 #荒野行动
   - PROCESS-NAME,com.netease.kolite	 #荒野行動-AIR
   - PROCESS-NAME,com.one.vpnapp	 #1VPN
@@ -70,7 +65,6 @@ payload: # CreatedTime：2026-12-19 08:49:25
   - PROCESS-NAME,com.patreon.android	 #Patreon
   - PROCESS-NAME,com.phonewalls.stockwallpapers	 #PhoneWalls
   - PROCESS-NAME,com.pinterest	 #Pinterest
-  - PROCESS-NAME,com.qqgame.happymj	 #欢乐麻将
   - PROCESS-NAME,com.ss.android.ugc.trill	 #TikTok
   - PROCESS-NAME,com.starbucks.cn	 #星巴克
   - PROCESS-NAME,com.stardesk	 #StarDesk

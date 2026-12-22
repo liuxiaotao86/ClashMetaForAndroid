@@ -10,7 +10,6 @@ com.Yostar.AzurpromiliaJP
 com.abjlvcha.main
 com.abs.cpu_z_advance
 com.absinthe.libchecker
-com.aitutor.hippo
 com.anthropic.claude
 com.authy.authy
 com.block.juggle
@@ -42,8 +41,6 @@ com.google.android.play.games
 com.google.android.safetycore
 com.google.android.youtube
 com.google.ar.core
-com.gzhy.mnjmsjtly.vivo
-com.gzss.wdfd.vivo
 com.hunantv.imgo.activity.inter
 com.icalculatorapp.icalculator
 com.ilivedata.viitor
@@ -55,13 +52,11 @@ com.iqiyi.i18n
 com.jkydt.app
 com.kakao.talk
 com.larus.wolf
-com.ly.xssjbljq.vivo
 com.mi.android.globalFileexplorer
 com.miHoYo.GenshinImpact
 com.mihoyo.hoyolab
 com.moonshot.kimichat
 com.navercorp.game.android.community
-com.nebula.karing
 com.netease.ko
 com.netease.kolite
 com.one.vpnapp
@@ -69,7 +64,6 @@ com.openai.chatgpt
 com.patreon.android
 com.phonewalls.stockwallpapers
 com.pinterest
-com.qqgame.happymj
 com.ss.android.ugc.trill
 com.starbucks.cn
 com.stardesk
