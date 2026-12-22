@@ -43,6 +43,7 @@ com.google.android.safetycore
 com.google.android.youtube
 com.google.ar.core
 com.gzhy.mnjmsjtly.vivo
+com.gzss.wdfd.vivo
 com.hunantv.imgo.activity.inter
 com.icalculatorapp.icalculator
 com.ilivedata.viitor
@@ -54,6 +55,7 @@ com.iqiyi.i18n
 com.jkydt.app
 com.kakao.talk
 com.larus.wolf
+com.ly.xssjbljq.vivo
 com.mi.android.globalFileexplorer
 com.miHoYo.GenshinImpact
 com.mihoyo.hoyolab
@@ -67,6 +69,7 @@ com.openai.chatgpt
 com.patreon.android
 com.phonewalls.stockwallpapers
 com.pinterest
+com.qqgame.happymj
 com.ss.android.ugc.trill
 com.starbucks.cn
 com.stardesk

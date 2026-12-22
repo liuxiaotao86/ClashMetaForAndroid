@@ -1,4 +1,4 @@
-payload: # CreatedTime：2026-12-22 16:09:56
+payload: # CreatedTime：2026-12-22 16:12:04
   - PROCESS-NAME,ai.x.grok	 #Grok
   - PROCESS-NAME,ai.x.grok.bot	 #Grok Bot
   - PROCESS-NAME,chat.hifun.android	 #HiFun嗨翻
@@ -44,6 +44,7 @@ payload: # CreatedTime：2026-12-22 16:09:56
   - PROCESS-NAME,com.google.android.youtube	 #YouTube
   - PROCESS-NAME,com.google.ar.core	 #Google Play Services for AR
   - PROCESS-NAME,com.gzhy.mnjmsjtly.vivo	 #模拟解谜世界
+  - PROCESS-NAME,com.gzss.wdfd.vivo	 #我的飞刀
   - PROCESS-NAME,com.hunantv.imgo.activity.inter	 #MangoTV
   - PROCESS-NAME,com.icalculatorapp.icalculator	 #计算器
   - PROCESS-NAME,com.ilivedata.viitor	 #ViiTor实时翻译
@@ -55,6 +56,7 @@ payload: # CreatedTime：2026-12-22 16:09:56
   - PROCESS-NAME,com.jkydt.app	 #驾考一点通
   - PROCESS-NAME,com.kakao.talk	 #KakaoTalk
   - PROCESS-NAME,com.larus.wolf	 #Dola
+  - PROCESS-NAME,com.ly.xssjbljq.vivo	 #像素世界：部落崛起
   - PROCESS-NAME,com.mi.android.globalFileexplorer	 #文件管理
   - PROCESS-NAME,com.miHoYo.GenshinImpact	 #原神
   - PROCESS-NAME,com.mihoyo.hoyolab	 #HoYoLAB
@@ -68,6 +70,7 @@ payload: # CreatedTime：2026-12-22 16:09:56
   - PROCESS-NAME,com.patreon.android	 #Patreon
   - PROCESS-NAME,com.phonewalls.stockwallpapers	 #PhoneWalls
   - PROCESS-NAME,com.pinterest	 #Pinterest
+  - PROCESS-NAME,com.qqgame.happymj	 #欢乐麻将
   - PROCESS-NAME,com.ss.android.ugc.trill	 #TikTok
   - PROCESS-NAME,com.starbucks.cn	 #星巴克
   - PROCESS-NAME,com.stardesk	 #StarDesk
